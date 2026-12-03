@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    a {
+        text-decoration: none;
+    }
+}
+body {background-color: rgb(0, 0, 0); color: white;}
+a {color: white;}
+
+.cor {
+    color: rgb(0, 0, 0);
+}
+.verde{
+    color: chartreuse;
+}
+.vermelho{
+    color: red;
+}
+.azul
+{color: blue;
+}
+.azul_claro{
+    color: aqua;
+}
+.preto{
+    color: black;
+}
+
+
+
+.back_branco{
+    background-color: white;
+}
+
+.back_preto{
+    background-color:rgb(0, 0, 0)
+}
+
+
+footer{
+    background-color: chartreuse;
+    color: black ;
+    text-align: center;
+    width: 100%;
+    padding: 1%;
+    align-items: center;
+    height: 50px;
+}
+
+header{
+    text-align: center;
+    display: flex;
+    width: 100%;
+    padding: 1%;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky; top: 0;
+    backdrop-filter: blur(10px);
+    p {color: white;}
+}
+main{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    h2 {
+        font-size: 10vw;
+    }
+    div {
+        max-width: 300px;
+        align-items: center;
+    }
+}
+section{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    h2 a{
+        color: chartreuse;
+        text-decoration: none;
+    }
+    a {
+        text-decoration: none;
+    }
+}
+
+article {
+  max-width: 720px;
+  margin: 24px auto;
+  padding: 20px;
+  background-color: #aaaaaa;
+  border: 30px solid rgb(97, 194, 0);
+  border-radius: 20px;
+  color: rgb(0, 0, 0);
+  a{color: chartreuse;}
+  h2 {
+    text-align: center;
+  }
+  a{
+    text-decoration: none;
+}
+}
+header nav form{
+    background-color: rgba(97, 194, 0, 0.726);
+    padding: 10px;
+    border-radius: 10px;
+}
+footer a{
+    background-color: rgba(97, 194, 0, 0.726);
+    padding: 10px;
+}
+
+.biblioteca{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+.CS, .RDR2, .WT, .HOI4, .GTA5 {
+    width: 260px;
+    max-width: 90%;
+    background-color: rgb(97, 194, 0);
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
